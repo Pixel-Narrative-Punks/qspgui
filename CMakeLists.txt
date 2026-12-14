@@ -45,8 +45,8 @@ else()
 endif()
 
 FetchContent_Declare(qsp-custom
-	GIT_REPOSITORY https://github.com/QSPFoundation/qsp.git
-	GIT_TAG master
+	GIT_REPOSITORY https://github.com/Pixel-Narrative-Punks/qsp
+	GIT_TAG feat-external-fun
 	#GIT_SHALLOW true # it works only with branch names and tags
 	GIT_PROGRESS true
 	SUBBUILD_DIR "${CMAKE_CURRENT_BINARY_DIR}/qsp-download"
